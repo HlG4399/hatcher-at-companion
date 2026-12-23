@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+* text=auto
+LICENSE text eol=lf
+LICENSE-CONTENT text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.sha256 text eol=lf
+*.txt text eol=lf
+*.pdf binary

@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# 原书和生成的文件只能留在本机.
+/input/*
+!/input/.gitkeep
+/build/
+/output/
+/outputs/
+.hatcher-*/
+*.[pP][dD][fF]
+!layout/navigation.pdf
+!supplements/notes.pdf
+!supplements/proofs.pdf
+!supplements/solutions.pdf
+*.zip
+*.tar
+*.gz
+*.7z
+*.bak
+*.tmp
+*.log
+*.dvi
+*.aux
+*.synctex*
+*.pkl
+
+# Python和本地编辑器.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
